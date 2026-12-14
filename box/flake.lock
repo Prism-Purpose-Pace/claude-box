@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796026689,
-        "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+        "lastModified": 1797255597,
+        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
         "ref": "refs/heads/master",
-        "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/disko"
@@ -59,11 +59,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796497007,
-        "narHash": "sha256-TrIgIRbebWgLXtGxWebQQ3+/421M7x6bwvyOfuLiz8o=",
-        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "lastModified": 1796961681,
+        "narHash": "sha256-II7rloIL0khsQcH7Sym6bA0BwzdWmdboUrTLPbq8pxM=",
+        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15675.3c1b4aef12b6/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15885.d80303f81960/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
